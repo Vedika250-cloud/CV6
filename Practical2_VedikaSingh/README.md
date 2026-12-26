@@ -1,138 +1,58 @@
 # Practical 2: RGB Channel Extraction and Visualization
 
-## 1. Objective
+## Objective
 
-Develop a Python application using OpenCV to extract, display, and reconstruct RGB channels of an image. Use the RGB channels to isolate green objects in the image. This application also isolates green objects using the HSV colour space.
+Extract the RGB channels from the colour image, analyse the intensity distribution and then reconstruct the image. Segment out the green colour using both RGB and HSV colour space.
 
-## 2. Problem Statement
+## Tasks Performed
 
-Image processing techniques are used by agricultural monitoring systems to identify plants from other elements in an image, such as soil and buildings.
+1. Read and display the images (using OpenCV).
+2. Change from BGR to RGB and get the R,G,B channels. Plot their histograms and find out the means.
+3. Reconstruct the image and see if it is the same (pixel by pixel).
+4. Segment out the green areas by doing an RGB comparison (i.e. G>R and G>B).
+5. Also do this by setting some HSV thresholds.
+6. See how each works on some natural veg and some artificial green stuff.
+7. Look at the effects of changing the thresholds and the lighting conditions.
 
-This exercise demonstrates how colour spaces can be used to isolate objects in an image. The RGB channels are extracted and analysed to identify green objects.
+## Folder Structure
 
-## 3. Technologies and Libraries Used
-
-- **Python:** Programming language used for implementation.
-- **OpenCV (cv2):** Image reading, colour space conversion, and segmentation.
-- **NumPy:** Pixel-level operations and mathematical calculations.
-- **Matplotlib:** Image visualization, channel display, and histogram generation.
-- **Pandas:** Statistical analysis and comparison tables.
-
-## 4. Dataset
-
-Three images are used for experimentation:
-
-- Chelsea image
-- Astronaut image
-- Colour wheel image
-
-Images are downloaded from the Google Drive link provided and stored in the `Images` folder.
-
-## 5. Methodology
-
-The practical implements RGB channel extraction, image reconstruction, and colour-based segmentation.
-
-### A. RGB Channel Extraction
-
-The images are initially stored in BGR format and converted into RGB format using:
-
-```python
-cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+```
+Practical2_VedikaSingh/
+├── Images/
+│   ├── 01_chelsea.png
+│   ├── 02_astronaut.png
+│   ├── 03_colorwheel.png
+│   ├── Artificial_Green_Object.png
+│   └── Natural_Leaf.png
+├── Practical2_VedikaSingh.ipynb
+└── README.md
 ```
 
-The Red, Green, and Blue channels are then extracted independently.
+## Requirements
 
-### B. RGB Channel Visualization
+- Python 3
+- OpenCV, NumPy, Pandas, Matplotlib and Jupyter
 
-Each RGB channel is isolated and displayed as a grayscale image to analyse the brightness and intensity of individual pixels in each channel.
-
-### C. Mean Intensity Calculation
-
-The average pixel intensity of each RGB channel is calculated using NumPy to determine the contribution of each channel to the image.
-
-### D. Image Reconstruction
-
-The extracted Red, Green, and Blue channels are combined using:
-
-```python
-cv2.merge([R, G, B])
+```
+pip install opencv-python numpy pandas matplotlib jupyter
 ```
 
-This reconstructs the original RGB image.
+## How to Run
 
-### E. RGB-Based Green Segmentation
+Open `Practical2_VedikaSingh.ipynb` from inside this folder in VS Code or Jupyter, then choose **Run All**.
 
-A binary mask is created to identify pixels where the green intensity is greater than both red and blue intensities.
+## Results on the Standard Images
 
-```python
-mask = (G > R) & (G > B)
-```
+| Image | RGB green pixels | HSV green pixels |
+|---|---|---|
+| Chelsea | 0.21% | 0.00% (6 pixels) |
+| Astronaut | 0.66% | 0.13% |
+| Color Wheel | 26.14% | 20.77% |
 
-### F. HSV-Based Green Segmentation
+## Conclusion
 
-The RGB image is converted into HSV colour space. Green regions are identified using lower and upper threshold values with OpenCV's `inRange()` function.
+The RGB comparison seemed to pick up more pixels than the HSV thresholding as HSV needs a certain range for the hue, min saturation and brightness. Colour alone does not distinguish between natural veg and other greens.
 
-```python
-cv2.inRange(hsv_image, lower_green, upper_green)
-```
+## Author
 
-The RGB and HSV segmentation results are compared to understand the differences between both methods.
-
-## 6. Statistical Analysis
-
-The following parameters are calculated and compared:
-
-| Parameter | Description |
-|---|---|
-| Red Mean Intensity | Average intensity of the red channel. |
-| Green Mean Intensity | Average intensity of the green channel. |
-| Blue Mean Intensity | Average intensity of the blue channel. |
-| RGB Detected Pixels | Number of pixels identified by RGB segmentation. |
-| HSV Detected Pixels | Number of pixels identified by HSV segmentation. |
-| Detection Percentage | Percentage of pixels detected by each segmentation method. |
-
-## 7. Histogram Analysis
-
-Pixel intensity values of the RGB channels are analysed using histograms.
-
-- **X-axis:** Pixel intensity values (0–255).
-- **Y-axis:** Number of pixels at each intensity.
-- **Red Histogram:** Distribution of red channel intensities.
-- **Green Histogram:** Distribution of green channel intensities.
-- **Blue Histogram:** Distribution of blue channel intensities.
-
-## 8. Experimental Analysis
-
-The practical investigates:
-
-1. Differences in the Red, Green, and Blue channels.
-2. Mean intensity variations across RGB channels.
-3. Reconstruction of the original image using extracted channels.
-4. Comparison between RGB-based and HSV-based green segmentation.
-5. Effects of changing HSV threshold values on segmentation results.
-6. Limitations of identifying vegetation using colour information alone.
-
-## 9. Expected Outputs
-
-- Original colour images.
-- Individual Red, Green, and Blue channel images.
-- RGB channel mean intensity comparison table.
-- Reconstructed RGB images.
-- RGB-based green segmentation masks.
-- HSV-based green segmentation masks.
-- RGB and HSV segmentation comparison table.
-- RGB channel histograms.
-- Threshold experiment results.
-- Observations and conclusions.
-
-## 10. Conclusion
-
-This exercise demonstrates RGB channel extraction and visualization using OpenCV. Each RGB channel is isolated and analysed before reconstructing the original image. Green objects are also isolated using RGB and HSV colour spaces. Tables, histograms, and segmented images are used to compare the two colour segmentation methods and understand their results.
-
-## 11. Execution
-
-The implementation is provided in the Jupyter Notebook:
-
-`practical2_Vedika_Singh.ipynb`
-
-The notebook contains the Python code for image processing, RGB channel extraction, image reconstruction, RGB and HSV segmentation, statistical analysis, histograms, and observations of the segmented images.
+Vedika Singh
