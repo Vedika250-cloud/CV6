@@ -1,0 +1,88 @@
+Image,Transformation,Width (pixels),Height (pixels),Total Pixels
+Images/01_coins.png,Original,384,303,116352
+Images/01_coins.png,Rotation 30 degrees,484,454,219736
+Images/01_coins.png,Rotation 45 degrees,485,485,235225
+Images/01_coins.png,Rotation 90 degrees,303,384,116352
+Images/01_coins.png,Rotation 180 degrees,384,303,116352
+Images/02_cat.png,Rotation 30 degrees,540,485,261900
+Images/02_cat.png,Rotation 45 degrees,531,531,281961
+Images/02_cat.png,Rotation 90 degrees,300,451,135300
+Images/02_cat.png,Rotation 180 degrees,451,300,135300
+Images/03_camera.png,Rotation 30 degrees,699,699,488601
+Images/03_camera.png,Rotation 45 degrees,724,724,524176
+Images/03_camera.png,Rotation 90 degrees,512,512,262144
+Images/03_camera.png,Rotation 180 degrees,512,512,262144
+Images/02_cat.png,Original,451,300,135300
+Images/01_coins.png,Rotation 30 degrees,484,454,219736
+Images/01_coins.png,Rotation 45 degrees,485,485,235225
+Images/01_coins.png,Rotation 90 degrees,303,384,116352
+Images/01_coins.png,Rotation 180 degrees,384,303,116352
+Images/02_cat.png,Rotation 30 degrees,540,485,261900
+Images/02_cat.png,Rotation 45 degrees,531,531,281961
+Images/02_cat.png,Rotation 90 degrees,300,451,135300
+Images/02_cat.png,Rotation 180 degrees,451,300,135300
+Images/03_camera.png,Rotation 30 degrees,699,699,488601
+Images/03_camera.png,Rotation 45 degrees,724,724,524176
+Images/03_camera.png,Rotation 90 degrees,512,512,262144
+Images/03_camera.png,Rotation 180 degrees,512,512,262144
+Images/03_camera.png,Original,512,512,262144
+Images/01_coins.png,Rotation 30 degrees,484,454,219736
+Images/01_coins.png,Rotation 45 degrees,485,485,235225
+Images/01_coins.png,Rotation 90 degrees,303,384,116352
+Images/01_coins.png,Rotation 180 degrees,384,303,116352
+Images/02_cat.png,Rotation 30 degrees,540,485,261900
+Images/02_cat.png,Rotation 45 degrees,531,531,281961
+Images/02_cat.png,Rotation 90 degrees,300,451,135300
+Images/02_cat.png,Rotation 180 degrees,451,300,135300
+Images/03_camera.png,Rotation 30 degrees,699,699,488601
+Images/03_camera.png,Rotation 45 degrees,724,724,524176
+Images/03_camera.png,Rotation 90 degrees,512,512,262144
+Images/03_camera.png,Rotation 180 degrees,512,512,262144
+Images/01_coins.png,Horizontal +50,384,303,116352
+Images/01_coins.png,Horizontal +100,384,303,116352
+Images/01_coins.png,Vertical +30,384,303,116352
+Images/01_coins.png,Vertical +60,384,303,116352
+Images/02_cat.png,Horizontal +50,451,300,135300
+Images/02_cat.png,Horizontal +100,451,300,135300
+Images/02_cat.png,Vertical +30,451,300,135300
+Images/02_cat.png,Vertical +60,451,300,135300
+Images/03_camera.png,Horizontal +50,512,512,262144
+Images/03_camera.png,Horizontal +100,512,512,262144
+Images/03_camera.png,Vertical +30,512,512,262144
+Images/03_camera.png,Vertical +60,512,512,262144
+Images/01_coins.png,Scaling 0.5x,192,152,29184
+Images/01_coins.png,Scaling 1.5x,576,454,261504
+Images/01_coins.png,Scaling 2.0x,768,606,465408
+Images/02_cat.png,Scaling 0.5x,226,150,33900
+Images/02_cat.png,Scaling 1.5x,676,450,304200
+Images/02_cat.png,Scaling 2.0x,902,600,541200
+Images/03_camera.png,Scaling 0.5x,256,256,65536
+Images/03_camera.png,Scaling 1.5x,768,768,589824
+Images/03_camera.png,Scaling 2.0x,1024,1024,1048576
+Images/01_coins.png,Hoeizontal Flip,384,303,116352
+Images/01_coins.png,Vertical Flip,384,303,116352
+Images/01_coins.png,Both Flip,384,303,116352
+Images/02_cat.png,Hoeizontal Flip,451,300,135300
+Images/02_cat.png,Vertical Flip,451,300,135300
+Images/02_cat.png,Both Flip,451,300,135300
+Images/03_camera.png,Hoeizontal Flip,512,512,262144
+Images/03_camera.png,Vertical Flip,512,512,262144
+Images/03_camera.png,Both Flip,512,512,262144
+Images/01_coins.png,Nearest Neighbour - Enlargement,768,606,465408
+Images/01_coins.png,Nearest Neighbour - Reduction,192,152,29184
+Images/01_coins.png,Billinear - Enlargement,768,606,465408
+Images/01_coins.png,Billinear - Reduction,192,152,29184
+Images/01_coins.png,Bilinear - Enlargement,768,606,465408
+Images/01_coins.png,Bilinear - Reduction,192,152,29184
+Images/02_cat.png,Nearest Neighbour - Enlargement,902,600,541200
+Images/02_cat.png,Nearest Neighbour - Reduction,226,150,33900
+Images/02_cat.png,Billinear - Enlargement,902,600,541200
+Images/02_cat.png,Billinear - Reduction,226,150,33900
+Images/02_cat.png,Bilinear - Enlargement,902,600,541200
+Images/02_cat.png,Bilinear - Reduction,226,150,33900
+Images/03_camera.png,Nearest Neighbour - Enlargement,1024,1024,1048576
+Images/03_camera.png,Nearest Neighbour - Reduction,256,256,65536
+Images/03_camera.png,Billinear - Enlargement,1024,1024,1048576
+Images/03_camera.png,Billinear - Reduction,256,256,65536
+Images/03_camera.png,Bilinear - Enlargement,1024,1024,1048576
+Images/03_camera.png,Bilinear - Reduction,256,256,65536
